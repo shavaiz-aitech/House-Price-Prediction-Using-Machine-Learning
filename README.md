@@ -71,6 +71,7 @@ House-Price-Prediction-Using-Machine-Learning/
 ├── src/                                    # Modular source scripts directory
 ├── .gitignore                              # Git exclusion rules
 ├── README.md                               # Project documentation
+├── requirements.txt
 └── submission.csv                          # Final Kaggle submission (Score: 0.12504)
 ```
 
