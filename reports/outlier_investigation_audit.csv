@@ -1,0 +1,7 @@
+Id,Neighborhood,OverallQual,OverallCond,LotArea,LotFrontage,GrLivArea,TotalBsmtSF,GarageArea,SalePrice,Investigation_Status,Handling_Decision
+524,Edwards,10,5,40094,130.0,4676,3138,884,184750,Further verification recommended,Retain - no deletion or capping
+692,NoRidge,10,6,21535,104.0,4316,2444,832,755000,Plausible - retain,Retain - no deletion or capping
+935,NAmes,7,7,27650,313.0,2069,585,505,242000,Plausible - retain,Retain - no deletion or capping
+1062,IDOTRR,3,4,18000,120.0,894,894,1248,81000,Further verification recommended,Retain - no deletion or capping
+1183,NoRidge,10,5,15623,160.0,4476,2396,813,745000,Plausible - retain,Retain - no deletion or capping
+1299,Edwards,10,5,63887,313.0,5642,6110,1418,160000,Further verification recommended,Retain - no deletion or capping
